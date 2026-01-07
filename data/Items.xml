@@ -1,0 +1,42 @@
+<Items>
+    <Item type="Weapon">
+        <Name>Sword</Name>
+        <Image>sword.png</Image>
+        <Damage>20</Damage>
+        <Range>5</Range>
+        <Value>0</Value>
+        <Cost>100</Cost>
+    </Item>
+    <Item type="Weapon">
+        <Name>Axe</Name>
+        <Image>axe.png</Image>
+        <Damage>30</Damage>
+        <Range>4</Range>
+        <Value>0</Value>
+        <Cost>150</Cost>
+    </Item>
+    <Item type="Weapon">
+        <Name>Bow</Name>
+        <Image>bow.png</Image>
+        <Damage>15</Damage>
+        <Range>10</Range>
+        <Value>0</Value>
+        <Cost>200</Cost>
+    </Item>
+     <Item type="Potion">
+        <Name>Health Potion</Name>
+        <Image>health_potion.png</Image>
+        <Damage>0</Damage>
+        <Range>0</Range>
+        <Value>20</Value>
+        <Cost>50</Cost>
+    </Item>
+    <Item type="Potion">
+        <Name>Mana Potion</Name>
+        <Image>mana_potion.png</Image>
+        <Damage>0</Damage>
+        <Range>0</Range>
+        <Value>20</Value>
+        <Cost>50</Cost>
+    </Item>
+</Items>

@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B5126D4C-7FE0-4552-BC8C-E68D529C22B2}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>GXPEngine</RootNamespace>
+    <AssemblyName>GXPEngine</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>False</Optimize>
+    <OutputPath>bin\Debug</OutputPath>
+    <DefineConstants>DEBUG;</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <ConsolePause>False</ConsolePause>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>none</DebugType>
+    <Optimize>True</Optimize>
+    <OutputPath>bin\Release</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <ConsolePause>False</ConsolePause>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <ItemGroup>
+    <Reference Include="MonoGame.Extended, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MonoGame.Extended.1.1.0\lib\portable-net45+win8+wpa81\MonoGame.Extended.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\ChestBox.cs" />
+    <Compile Include="Classes\Menu.cs" />
+    <Compile Include="Classes\Coin.cs" />
+    <Compile Include="Classes\Dialog.cs" />
+    <Compile Include="Classes\Fire.cs" />
+    <Compile Include="Classes\HUD.cs" />
+    <Compile Include="Classes\Item.cs" />
+    <Compile Include="Classes\Level.cs" />
+    <Compile Include="Classes\LifeBar.cs" />
+    <Compile Include="Classes\Player.cs" />
+    <Compile Include="Classes\Projectile.cs" />
+    <Compile Include="Classes\Collider.cs" />
+    <Compile Include="Classes\Shop.cs" />
+    <Compile Include="Classes\Status.cs" />
+    <Compile Include="Classes\Swordman.cs" />
+    <Compile Include="Classes\Trigger.cs" />
+    <Compile Include="Classes\Weapon.cs" />
+    <Compile Include="Classes\Tile.cs" />
+    <Compile Include="Classes\Wizard.cs" />
+    <Compile Include="MyGame.cs" />
+    <Compile Include="GXPEngine\Canvas.cs" />
+    <Compile Include="GXPEngine\Game.cs" />
+    <Compile Include="GXPEngine\GameObject.cs" />
+    <Compile Include="GXPEngine\Sound.cs" />
+    <Compile Include="GXPEngine\SoundChannel.cs" />
+    <Compile Include="GXPEngine\Sprite.cs" />
+    <Compile Include="GXPEngine\Core\BlendMode.cs" />
+    <Compile Include="GXPEngine\Core\BoxCollider.cs" />
+    <Compile Include="GXPEngine\Core\Collider.cs" />
+    <Compile Include="GXPEngine\Core\GLContext.cs" />
+    <Compile Include="GXPEngine\Core\Rectangle.cs" />
+    <Compile Include="GXPEngine\Core\Texture2D.cs" />
+    <Compile Include="GXPEngine\Core\Transformable.cs" />
+    <Compile Include="GXPEngine\Core\Vector2.cs" />
+    <Compile Include="GXPEngine\FMOD\FMOD.cs" />
+    <Compile Include="GXPEngine\Managers\CollisionManager.cs" />
+    <Compile Include="GXPEngine\Managers\UpdateManager.cs" />
+    <Compile Include="GXPEngine\OpenGL\GL.cs" />
+    <Compile Include="GXPEngine\Pivot.cs" />
+    <Compile Include="GXPEngine\AnimationSprite.cs" />
+    <Compile Include="GXPEngine\Mathf.cs" />
+    <Compile Include="GXPEngine\Utils\Input.cs" />
+    <Compile Include="GXPEngine\Utils\Key.cs" />
+    <Compile Include="GXPEngine\Utils\MouseHandler.cs" />
+    <Compile Include="GXPEngine\Utils\Time.cs" />
+    <Compile Include="GXPEngine\Utils\Utils.cs" />
+    <Compile Include="GXPEngine\AddOns\Camera.cs" />
+    <Compile Include="GXPEngine\AddOns\HierarchyManager.cs" />
+    <Compile Include="GXPEngine\AddOns\Settings.cs" />
+    <Compile Include="GXPEngine\AddOns\TiledMapParser.cs" />
+    <Compile Include="GXPEngine\AddOns\Window.cs" />
+    <Compile Include="GXPEngine\AddOns\EasyDraw.cs" />
+    <Compile Include="Properties\Data.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Data.settings</DependentUpon>
+    </Compile>
+    <Compile Include="TiledSharp\AssemblyInfo.cs" />
+    <Compile Include="TiledSharp\Group.cs" />
+    <Compile Include="TiledSharp\ImageLayer.cs" />
+    <Compile Include="TiledSharp\Layer.cs" />
+    <Compile Include="TiledSharp\Map.cs" />
+    <Compile Include="TiledSharp\ObjectGroup.cs" />
+    <Compile Include="TiledSharp\TiledCore.cs" />
+    <Compile Include="TiledSharp\Tileset.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Data.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Data.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+</Project>

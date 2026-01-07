@@ -1,35 +1,7 @@
-# Game Programming Game (Python Version)
+# Game Programming Game
 
-This is a Python rewrite of the original C# GXPEngine game, using Pygame.
+If the game crashes is because you need to install the font inside Debug/Data/Font
 
-## Installation
+If you have questions, send me an email to filippoml@yahoo.it
 
-1.  Ensure you have Python 3 installed.
-2.  Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-## Running the Game
-
-Run the game using:
-```bash
-python main.py
-```
-
-## Features
-
-*   Platformer mechanics (Jump, Move).
-*   Level loading (Tiled `.tmx` map support).
-*   Enemies and Combat.
-*   HUD and Inventory system.
-
-## Controls
-
-*   **Arrow Keys / WASD**: Move
-*   **Space / W / UP**: Jump
-*   **Mouse Click**: Attack (if weapon equipped)
-
-## Notes
-
-*   If assets are missing, placeholder rectangles will be generated.
+Enojoy ;)
